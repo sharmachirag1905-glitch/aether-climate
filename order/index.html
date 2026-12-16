@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#090d12" />
+    <meta name="description" content="Prepare an air conditioning service request for Aether Climate in New York City." />
+    <title>Service Request | Aether Climate</title>
+  </head>
+  <body>
+    <div id="site-header"></div>
+    <main>
+      <section class="order-heading section-wrap">
+        <div>
+          <p class="eyebrow">SERVICE REQUEST <span class="eyebrow-line"></span> NEW YORK CITY</p>
+          <h1>Let’s get a clearer<br /><span>picture of your AC.</span></h1>
+          <p class="page-intro">Tell us a little about your space and what you have noticed. You can review your request before anything is sent.</p>
+        </div>
+        <figure class="photo-card page-photo">
+          <img src="/images/order-ac-repairer.png" alt="An AC repairer inspecting the filters inside a wall-mounted unit." decoding="async" />
+          <figcaption class="photo-caption">
+            <span>AC repairer inspecting an indoor unit · illustrative, not Aether Climate staff</span>
+            <small>Provided for the Aether Climate website.</small>
+          </figcaption>
+        </figure>
+      </section>
+
+      <section class="section-wrap order-context">
+        <figure class="photo-card order-context-photo">
+          <img src="/images/order-ac-model.png" alt="A white wall-mounted air conditioner releasing icy-looking airflow." loading="lazy" decoding="async" />
+          <figcaption class="photo-caption">
+            <span>Split AC with cool airflow · supplied image</span>
+            <small>Provided for the Aether Climate website.</small>
+          </figcaption>
+        </figure>
+        <div class="order-context-copy">
+          <p class="eyebrow">A GOOD REQUEST STARTS WITH A FEW DETAILS</p>
+          <h2>Start with what you can see.</h2>
+          <p class="section-lede">No diagnosis or technical vocabulary is needed. A simple description can help you organize what to ask. Service availability is not confirmed through this site.</p>
+          <ul class="order-context-list">
+            <li>Which room or area is affected?</li>
+            <li>What changed, and when did you first notice?</li>
+            <li>Is there a model label that is easy to read?</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section-wrap order-layout">
+        <form id="service-request" class="request-form">
+          <div class="form-heading"><span>01</span><div><h2>What’s going on?</h2><p>Share the essentials. Required fields are marked.</p></div></div>
+          <div class="form-grid">
+            <label class="field"><span>Your name <b aria-hidden="true">*</b></span><input name="name" autocomplete="name" required maxlength="80" placeholder="How should we address you?" /></label>
+            <label class="field"><span>Email address <b aria-hidden="true">*</b></span><input name="email" type="email" autocomplete="email" required maxlength="254" placeholder="you@example.com" /></label>
+            <label class="field"><span>Phone number <small>Optional</small></span><input name="phone" type="tel" autocomplete="tel" maxlength="30" placeholder="If you prefer a call" /></label>
+            <label class="field"><span>NYC borough <b aria-hidden="true">*</b></span><select name="borough" required><option value="" selected disabled>Choose your borough</option><option>Manhattan</option><option>Brooklyn</option><option>Queens</option><option>The Bronx</option><option>Staten Island</option><option>Other / not sure</option></select></label>
+            <label class="field"><span>What kind of service? <b aria-hidden="true">*</b></span><select name="service" required><option value="" selected disabled>Choose a service</option><option>AC repair / troubleshooting</option><option>AC is not cooling</option><option>Leak / unusual noise</option><option>Not sure yet</option></select></label>
+            <label class="field"><span>When works for you? <b aria-hidden="true">*</b></span><select name="timing" required><option value="" selected disabled>Choose a time frame</option><option>As soon as possible</option><option>Within a few days</option><option>Flexible / planning ahead</option></select></label>
+            <label class="field field-full"><span>Anything else we should know? <small>Optional</small></span><textarea name="details" rows="4" maxlength="1200" placeholder="Symptoms, system type, or other helpful context"></textarea></label>
+          </div>
+          <button type="submit" class="button button-primary submit-button">Review my request <span aria-hidden="true">↗</span></button>
+          <p class="form-privacy"><span aria-hidden="true">◇</span> This demo form keeps your details in this page only. Nothing is sent or saved.</p>
+        </form>
+
+        <aside class="request-aside">
+          <div class="request-aside-card">
+            <p class="eyebrow">A GOOD STARTING POINT</p>
+            <h2>Not sure what to call the problem?</h2>
+            <p>That’s okay. Describe what you are noticing — warm air, leaks, unusual sounds, or a unit that will not turn on.</p>
+            <button type="button" class="text-link assistant-prompt" data-prompt="My AC isn't cooling. What should I check?">Ask the Aether assistant <span aria-hidden="true">↗</span></button>
+          </div>
+          <div class="request-note"><span class="note-icon" aria-hidden="true">✳</span><p><strong>A note on booking</strong><br />This website has no connected booking service yet. Your request will not be delivered to a technician.</p></div>
+        </aside>
+      </section>
+
+      <section id="request-feedback" class="section-wrap request-feedback" aria-live="polite" hidden></section>
+
+      <section class="section-wrap order-guide">
+        <div class="section-heading-row">
+          <div><p class="eyebrow">A LITTLE PREP GOES A LONG WAY</p><h2>Useful details, no jargon required.</h2></div>
+          <p>If you are not sure what kind of unit you have, leave it blank. A plain description is a good starting point.</p>
+        </div>
+        <div class="order-guide-grid">
+          <article><span>01 / THE SYSTEM</span><h3>Where is it?</h3><p>Let us know which room or area it serves. If there is a model label that is easy to reach, you can note it.</p></article>
+          <article><span>02 / THE SYMPTOM</span><h3>What changed?</h3><p>Warm air, reduced airflow, a leak, unusual noise, or trouble turning on are useful descriptions.</p></article>
+          <article><span>03 / THE TIMING</span><h3>When did you notice?</h3><p>Share whether it started suddenly or has been happening for a while, and whether it is constant or occasional.</p></article>
+        </div>
+      </section>
+
+      <section class="section-wrap order-faq">
+        <div><p class="eyebrow">BEFORE YOU SEND ANYTHING</p><h2>About this request form.</h2></div>
+        <div class="faq-list">
+          <details><summary>Will my request reach a technician?</summary><p>No. This demo currently runs only in your browser and does not transmit or store form details.</p></details>
+          <details><summary>What should I do if I smell something burning?</summary><p>Turn the system off, keep clear of electrical components, and seek qualified assistance. Do not remove covers or attempt electrical repairs.</p></details>
+          <details><summary>Can I submit the form if I do not know the unit type?</summary><p>Yes. Choose “Not sure yet” and describe what you have noticed in your own words.</p></details>
+        </div>
+      </section>
+    </main>
+    <div id="site-footer"></div>
+    <div id="assistant-root"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
